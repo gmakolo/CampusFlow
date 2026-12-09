@@ -44,6 +44,6 @@ Separate integration checks are in `integration_checks/`; see [the integration c
 
 ## Project status
 
-CampusFlow is a command-line application, not a web service or REST API. The project was developed collaboratively; see the repository history and documentation for the contribution and integration context. The follow-up-note menu adapter still depends on an interface that is not present in this repository, and the integration notes describe that remaining gap. The implemented ticket workflows and JSON storage are available independently.
+CampusFlow is a command-line application, not a web service or REST API. It was started by gmakolo and extended collaboratively with miikese; the search, reporting, and CLI work was merged into `main`. The follow-up-note menu adapter still depends on an interface that is not present in this repository. Ticket workflows and JSON storage are implemented in the existing modules.
 
 No screenshots are included because this application runs in a terminal.
